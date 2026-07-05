@@ -1,0 +1,6 @@
+{
+  "name": "ZedLoan",
+  "description": "A micro-loan platform for Zambia featuring Airtel Money integration, automated KYC, and smart collection logic.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
